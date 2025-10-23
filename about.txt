@@ -1,0 +1,10 @@
+Proyecto: Practica_01_Seminario_2025
+
+Descripción:
+Este proyecto es una práctica inicial del Seminario 2025.
+Contiene un archivo index.html con un mensaje de bienvenida simple,
+desarrollado para familiarizarse con el uso de Visual Studio Code,
+Git y GitHub. 
+
+El objetivo es aprender a crear, versionar y publicar proyectos
+web básicos utilizando flujos de trabajo modernos con Git.
